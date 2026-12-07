@@ -45,7 +45,8 @@ Cada ejecución produce `bitcoin-summary.md`, `utxo-analysis.csv`, `transaction-
 
 **RootCause Bitcoin Defense es el hermano de custodia de
 [rootcause-windows-inspector](https://github.com/vladimiracunadev-create/rootcause-windows-inspector),
-[rootcause-web-inspector](https://github.com/vladimiracunadev-create/rootcause-web-inspector)
+[rootcause-web-inspector](https://github.com/vladimiracunadev-create/rootcause-web-inspector),
+[rootcause-linux-inspector](https://github.com/vladimiracunadev-create/rootcause-linux-inspector)
 y [rootcause-mobile-inspector](https://github.com/vladimiracunadev-create/rootcause-mobile-inspector):**
 una aplicación local y watch-only que inventaría **la procedencia de tus claves
 Bitcoin**, escrita en JavaScript sobre Node, **sin una sola dependencia**.
